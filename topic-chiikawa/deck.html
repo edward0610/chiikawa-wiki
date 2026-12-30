@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一起認識吉伊卡哇</title>
+  <style>
+    :root { color-scheme: light; font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif; color: #594350; background: #fff5f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 90% 8%, #fff6cf, transparent 30%), #fff5f6; }
+    button, summary { font: inherit; }
+    button { cursor: pointer; }
+    a { color: #755286; overflow-wrap: anywhere; }
+    .shell { max-width: 1050px; margin: auto; padding: 1.5rem; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .brand { font-weight: 800; letter-spacing: .08em; color: #b36f80; }
+    .menu { position: relative; z-index: 2; }
+    .menu > summary, button { border: 1px solid #edc9d1; border-radius: 999px; padding: .65rem 1.2rem; background: #fff; color: #76525f; }
+    .menu > summary { cursor: pointer; list-style: none; }
+    .menu > summary::-webkit-details-marker { display: none; }
+    .menu ol { position: absolute; right: 0; width: min(23rem, 85vw); max-height: 65vh; overflow: auto; background: #fff; border: 1px solid #efd6dc; border-radius: 1rem; box-shadow: 0 12px 35px #8f6c7930; padding: .7rem; list-style: none; }
+    .menu li button { width: 100%; text-align: left; border: 0; border-radius: .6rem; padding: .55rem .7rem; }
+    .menu li button[aria-current="true"] { background: #fff0f3; font-weight: bold; }
+    .slide { min-height: 30rem; background: #fff; border: 2px solid #f4dce1; border-radius: 2rem; box-shadow: 0 16px 50px #b0849020; padding: clamp(1.5rem, 5vw, 4rem); }
+    .slide[hidden] { display: none; }
+    .slide h1, .slide h2 { color: #785767; line-height: 1.3; margin: 0 0 1.5rem; font-size: clamp(1.8rem, 5vw, 3rem); }
+    .slide p { font-size: clamp(1.05rem, 2vw, 1.3rem); line-height: 1.9; }
+    .intro { background: linear-gradient(140deg, #fff 45%, #ffe7ed); }
+    .intro h1 { margin-top: 3rem; }
+    .soft-box, .character, .tip, .timeline { background: #fff7f8; border: 1px solid #f1d8dd; border-radius: 1.2rem; padding: 1.1rem 1.3rem; margin: 1rem 0; }
+    .timeline { border-left: .4rem solid #f2b9c7; }
+    .character summary, .tip summary { cursor: pointer; font-weight: 700; color: #a45e73; }
+    .character:nth-of-type(even) { background: #f2f8ff; border-color: #d7e8f4; }
+    .tip { display: inline-block; vertical-align: middle; padding: .25rem .7rem; margin: .25rem 0; }
+    .tip p { margin: .4rem 0; font-size: 1rem; }
+    .source { margin-top: 2rem; font-size: .82rem; line-height: 1.7; color: #806b76; }
+    .controls { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+    .controls button:disabled { opacity: .4; cursor: default; }
+    .progress-wrap { flex: 1; text-align: center; min-width: 0; }
+    progress { width: 100%; height: .7rem; accent-color: #db91a6; }
+    #page-count { display: block; font-size: .85rem; }
+    :focus-visible { outline: 3px solid #a95e8a; outline-offset: 3px; }
+    @media (max-width: 600px) { .shell { padding: .8rem; } .slide { min-height: 26rem; border-radius: 1.3rem; } .controls { gap: .45rem; } .controls button { padding: .55rem .7rem; } }
+    @media print { .menu, .controls { display: none; } .slide, .slide[hidden] { display: block; min-height: 0; break-after: page; box-shadow: none; } details > * { display: block; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <span class="brand">ちいかわ</span>
+      <details class="menu">
+        <summary>目錄</summary>
+        <ol id="contents"></ol>
+      </details>
+    </header>
+    <main>
+      <section class="slide intro">
+        <h1>一起認識吉伊卡哇</h1>
+        <p>從吉伊卡哇、哈奇與小兔的故事開始。</p>
+        <div class="source">[Wiki: <a href="../wiki/entities/main-characters.md">wiki/entities/main-characters.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>從漫畫開始</h2>
+        <p>ナガノ（Nagano）的書籍收錄了作者在 Twitter 發表的作品，另有新繪內容。</p>
+        <div class="timeline"><p>MANTANWEB 指出：角色於 2017 年 5 月誕生；漫畫於 2020 年 1 月起在獨立的 X 帳號發表。</p></div>
+        <div class="source">[Wiki: <a href="../wiki/concepts/media.md">wiki/concepts/media.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>認識吉伊卡哇</h2>
+        <details class="character">
+          <summary>吉伊卡哇（ちいかわ）</summary>
+          <p>吉伊卡哇溫柔、害羞，緊張時常會流淚。哈奇和小兔會支持他。</p>
+        </details>
+        <div class="source">[Wiki: <a href="../wiki/entities/main-characters.md">wiki/entities/main-characters.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>認識哈奇與小兔</h2>
+        <details class="character">
+          <summary>哈奇（ハチワレ）</summary>
+          <p>哈奇積極樂觀，會幫吉伊卡哇克服恐懼；外表雖然像貓，但不一定是貓。</p>
+        </details>
+        <details class="character">
+          <summary>小兔（うさぎ）</summary>
+          <p>小兔活潑、不怕事，會發出「Yaha!」和「Ura!」；官方角色介紹未明確揭曉小兔的身分與住處。</p>
+        </details>
+        <div class="source">[Wiki: <a href="../wiki/entities/main-characters.md">wiki/entities/main-characters.md</a>, <a href="../wiki/concepts/daily-life.md">wiki/concepts/daily-life.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>友情與日常</h2>
+        <div class="soft-box"><p>哈奇和小兔會支持吉伊卡哇。</p></div>
+        <div class="soft-box"><p>他們也會一起吃美食。</p></div>
+        <div class="source">[Wiki: <a href="../wiki/concepts/daily-life.md">wiki/concepts/daily-life.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>可愛日常，也有辛苦時刻</h2>
+        <p>角色用勞動所得取得想要的東西，工作包括拔草、貼貼紙和討伐。</p>
+        <p>討伐有危險；拔草有檢定制度。周圍也有來歷不明的存在。</p>
+        <details class="tip"><summary>討伐</summary><p>有危險的工作。</p></details>
+        <div class="source">[Wiki: <a href="../wiki/concepts/daily-life.md">wiki/concepts/daily-life.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>從漫畫走向動畫與電影</h2>
+        <div class="soft-box"><p>電視動畫改編自ナガノ的漫畫；MANTANWEB 指出動畫於 2022 年開始播出。</p></div>
+        <div class="soft-box"><p>電影《映画ちいかわ 人魚の島のひみつ》的原作與劇本由ナガノ負責。</p></div>
+        <div class="source">[Wiki: <a href="../wiki/concepts/media.md">wiki/concepts/media.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>不只漫畫：遊戲與體驗設施</h2>
+        <div class="soft-box"><p>手機遊戲《ちいかわぽけっと》以漫畫為原作，包含拔草與討伐等玩法。</p></div>
+        <div class="soft-box"><p>東京都的「ちいかわパーク」是能進入吉伊卡哇世界的體驗型設施，也歡迎初次接觸作品的人。</p></div>
+        <div class="source">[Wiki: <a href="../wiki/concepts/experiences.md">wiki/concepts/experiences.md</a>]</div>
+      </section>
+      <section class="slide">
+        <h2>一起回顧</h2>
+        <div class="soft-box"><p>角色：吉伊卡哇、哈奇與小兔。</p></div>
+        <div class="soft-box"><p>世界：有友情、美食，也有勞動與未知。</p></div>
+        <div class="soft-box"><p>延伸體驗：手機遊戲與體驗型設施。</p></div>
+        <div class="source">[Wiki: <a href="../wiki/entities/main-characters.md">wiki/entities/main-characters.md</a>, <a href="../wiki/concepts/daily-life.md">wiki/concepts/daily-life.md</a>, <a href="../wiki/concepts/experiences.md">wiki/concepts/experiences.md</a>]</div>
+      </section>
+    </main>
+    <nav class="controls" aria-label="簡報導覽">
+      <button id="previous" type="button">上一頁</button>
+      <div class="progress-wrap">
+        <progress id="progress" value="1" max="9" aria-label="簡報進度"></progress>
+        <span id="page-count" aria-live="polite"></span>
+      </div>
+      <button id="next" type="button">下一頁</button>
+    </nav>
+  </div>
+  <script>
+    (() => {
+      const slides = Array.from(document.querySelectorAll(".slide"));
+      const previous = document.getElementById("previous");
+      const next = document.getElementById("next");
+      const progress = document.getElementById("progress");
+      const pageCount = document.getElementById("page-count");
+      const contents = document.getElementById("contents");
+      const menu = document.querySelector(".menu");
+      let current = 0;
+      const entries = slides.map((slide, index) => {
+        const item = document.createElement("li");
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = slide.querySelector("h1, h2").textContent;
+        button.addEventListener("click", () => { show(index); menu.open = false; });
+        item.appendChild(button);
+        contents.appendChild(item);
+        return button;
+      });
+      function show(index) {
+        current = Math.max(0, Math.min(index, slides.length - 1));
+        slides.forEach((slide, i) => { slide.hidden = i !== current; });
+        entries.forEach((entry, i) => { entry.setAttribute("aria-current", String(i === current)); });
+        previous.disabled = current === 0;
+        next.disabled = current === slides.length - 1;
+        progress.max = slides.length;
+        progress.value = current + 1;
+        pageCount.textContent = `第 ${current + 1} 頁，共 ${slides.length} 頁`;
+      }
+      previous.addEventListener("click", () => show(current - 1));
+      next.addEventListener("click", () => show(current + 1));
+      document.addEventListener("keydown", (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.target.isContentEditable) return;
+        if (event.key === "ArrowRight") { event.preventDefault(); show(current + 1); }
+        if (event.key === "ArrowLeft") { event.preventDefault(); show(current - 1); }
+      });
+      show(0);
+    })();
+  </script>
+</body>
+</html>
