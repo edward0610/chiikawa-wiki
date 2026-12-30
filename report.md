@@ -22,4 +22,4 @@
 ## 簡報
 - 簡報已依使用者提供的逐頁稿獨立審查意見修正第四頁並取得複審結果；逐頁稿與實際 HTML 文字比對通過。
 - `python -B scripts/check_deck.py`：退出碼 0；本機瀏覽器互動測試通過。完整輸出、條件與簡報對照見 [簡報階段紀錄](topic-chiikawa/report.md)。
-- 尚未公開部署；簡報成品若需獨立審查，應在新對話進行，不能以本對話的測試代替。
+- 使用者提供的 GitHub Actions 畫面顯示 Pages 建置與部署成功；簡報網址為 https://edward0610.github.io/chiikawa-wiki/topic-chiikawa/deck.html。本次未另行連線驗證公開網址。

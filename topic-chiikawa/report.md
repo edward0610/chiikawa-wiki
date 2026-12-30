@@ -38,4 +38,6 @@ exit code: 0
 | 遊戲與體驗設施 | [遊戲與設施](../wiki/concepts/experiences.md) |
 | 回顧 | [主要角色](../wiki/entities/main-characters.md)、[日常與世界](../wiki/concepts/daily-life.md)、[遊戲與設施](../wiki/concepts/experiences.md) |
 
-靜態檢查不能證明內容忠實度或涵蓋所有動態狀態。依使用者要求，HTML 成品仍可另由新對話獨立審查；目前未進行公開部署。
+靜態檢查不能證明內容忠實度或涵蓋所有動態狀態。使用者表示已完成成品審查；本紀錄未收到該次成品審查的詳細結果。
+
+使用者提供的 GitHub Actions 畫面顯示 Pages 建置與部署成功；簡報網址為 https://edward0610.github.io/chiikawa-wiki/topic-chiikawa/deck.html。本次未另行連線驗證公開網址。
